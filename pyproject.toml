@@ -9,22 +9,21 @@ license-files = ["LICENSE"]
 requires-python = ">=3.12,<3.14"
 dependencies = [
     "natsort (>=8.4.0,<9.0.0)",
-    "numpy (>=2.4.6,<3.0.0)",
+    "numpy (>=2.5.5,<3.0.0)",
     "polykit (>=0.15.0)",
     "psutil (>=7.2.2,<8.0.0)",
     "pygame (>=2.6.1,<3.0.0)",
     "pynput (>=1.8.2,<2.0.0)",
-    "pywin32 (>=311,<312) ; sys_platform == \"win32\"",
+    "pywin32 (>=312,<313) ; sys_platform == \"win32\"",
     "toml (>=0.10.2,<0.11.0)",
-    "tzdata (>=2026.2,<2027.0)",
+    "tzdata (>=2026.6,<2027.0)",
     "urllib3 (>=2.8.0,<3.0.0)",
-    "watchdog (>=6.0.0,<7.0.0)",
+    "watchdog (>=7.1.1,<8.0.0)",
 ]
 classifiers = [
     "Development Status :: 4 - Beta",
     "Environment :: Console",
     "Intended Audience :: End Users/Desktop",
-    "License :: OSI Approved :: MIT License",
     "Natural Language :: English",
     "Operating System :: Microsoft :: Windows",
     "Programming Language :: Python :: 3",
@@ -35,9 +34,9 @@ classifiers = [
 ]
 
 [tool.poetry.group.dev.dependencies]
-ruff = "^0.15.14"
-mypy = "^2.1.0"
-pyinstaller = "^6.20.0"
+ruff = "^0.17.7"
+mypy = "^2.4.1"
+pyinstaller = "^6.22.3"
 
 [build-system]
 requires = ["poetry-core>=2.0.0,<3.0.0"]
